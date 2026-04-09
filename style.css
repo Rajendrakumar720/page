@@ -1,0 +1,899 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+.box1{
+
+    width: 100%;
+    height: 70px;
+    background: gray;
+    display: flex;
+    position: relative;
+    padding: 5px 5px;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+    
+    
+}
+.nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    list-style-type: none;
+    font-size: 20px;
+    text-decoration: none;
+}
+.l1:hover{
+    color: orangered;
+
+}
+.l2:hover{
+    color: orangered;
+}
+.l3:hover{
+    color: orangered;
+}
+.l4:hover{
+    color: orangered;
+}
+.l5:hover{
+    color: orangered;
+}
+
+.l6{
+    background: orangered;
+    padding: 6px 6px;
+    box-shadow: 2px 3px;
+   
+    
+}
+
+.l6:hover{
+    background:black;
+    box-shadow: 2px 3px orangered;
+    color: white;
+}
+
+.box2{
+    height: 650px;
+    width: 100%;
+    background-color:#fec4481A;
+    /* position: fixed; */
+    position: relative;
+    overflow: hidden; 
+
+    
+}
+
+.box3{
+    height: 800px;
+    width: 600px;
+    background:#fec44866;
+    
+    position: absolute;
+    left: 900px;
+    top:  -250px;
+    right: 60px;
+    transform: rotate(35deg);
+    border-radius: 10px;
+    overflow: hidden;
+   
+}
+img{
+    
+    position:absolute;
+    right: 100px;
+    top: 200px;
+    z-index: 1;
+    height: 500px;
+    width: 500px;
+}
+.box4{
+    position: absolute;
+    top: 320px;
+    margin: 30px;
+
+}
+.box4 h1{
+    font-size: 50px;
+}
+.box4 p{
+    font-size: 20px;
+}
+.btn{
+    padding: 15px 25px;
+    background-color:orangered;
+    box-shadow:6px 6px black ;
+    color: white;
+    border: none;
+    
+}
+.btn:hover{
+    background-color:black;
+    box-shadow:4px 4px orangered ;
+    transition: btn 2s 1s ease-in-out normal;
+} 
+
+.btn1{
+  padding: 15px 25px;
+  background-color:orangered;
+  box-shadow:6px 6px orangered  ;
+  color: white;
+  border: none;
+  text-decoration: none;
+  
+}
+.btn1:hover{
+  background-color:orangered;
+  box-shadow:4px 4px black ;
+  transition: btn 2s 1s ease-in-out normal;
+} 
+
+.p1{
+    font-size: 50px;
+}
+.box5{
+    height: 80px;
+    width: 100%;
+    background: #2b2727;
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 25px;
+
+}
+.box6{
+    height: 700px;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    /* position: relative; */
+}
+.box6 img{
+    position: absolute;
+    right: -680px;
+    top: 100px;
+   
+
+}
+.header{
+    position: relative;
+    left: 680px;
+    width: 500px;
+    height: 400px; 
+    background: pink;
+    text-align: justify;
+    top: 150px;
+    padding-right: 60px;
+   
+    
+
+}
+.header1{
+    
+    /* position:absolute;  */
+
+}
+.header2{
+    /* position: absolute; */
+    left: 150px;
+    
+    
+
+}
+
+
+
+
+
+/*  THIRD PAGE grid */
+
+    .container{
+        background-image: url("img/bg-effect-1.png");
+        height: 1150px ;
+        width: 100%;
+
+    }
+  
+  .services {
+    width: 100%;
+    /* margin: 60px auto; */
+  }
+  
+  .services h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-top: 50px;
+    letter-spacing: 3px;
+
+  }
+  
+  .services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .service-box {
+    height: 250px;
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+    border: 2px solid #000;
+    /* box-shadow: 6px 6px 0 #000; */
+    margin: 30px 30px;
+    
+  }
+  
+  .icon {
+    width: 70px;
+    height: 70px;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    background: #fff;
+    padding: 40px 40px;
+    margin-top: 30px;
+    margin-left: 80px;
+    
+  }
+  .content{
+    padding: 40px 40px;
+  }
+  
+  .content h3 {
+    margin-bottom: 10px;
+    
+  }
+  
+  .content p {
+    font-size: 14px;
+    line-height: 1.6;
+    
+  }
+  
+  
+  .grid1 { background: #a7dad8; }
+
+  .grid1:hover{
+    background-color:#a7dad8;
+    box-shadow:8px 8px black;
+  }
+  
+  .grid2 { background: #ffc94b; }
+  .grid2:hover{
+    background-color:#ffc94b;
+    box-shadow:8px 8px black;
+  }
+  .grid3 { background: #ffd1b8; }
+  .grid3:hover{
+    background-color:#ffd1b8;
+    box-shadow:8px 8px black;
+  }
+  .grid4 { background: #9bbcff; }
+  .grid4:hover{
+    background-color:#9bbcff;
+    box-shadow:8px 8px black;
+  }
+  .grid5 { background: #cbdba8; }
+  .grid5:hover{
+    background-color:#cbdba8;
+    box-shadow:8px 8px black;
+  }
+  .grid6{ background: #d8d6ff; }
+  .grid6:hover{
+    background-color:#d8d6ff;
+    box-shadow:8px 8px black;
+  }
+ 
+   
+  /* SECOND PAGE SECTION */
+  .content-section {
+    height: 700px;
+    width: 100%;
+  }
+  
+  .content1 {
+    height: 300px;
+    position: absolute;
+    left: 700px;
+    top: 800px;
+    text-align: initial;
+
+  }
+  .content1 h1 {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin-top: 100px;
+  }
+  .content1 p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 35px;
+  }
+  .stats {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 35px;
+  }
+  .stat-box h2 {
+    color: #ff6a00;
+    font-size: 32px;
+    margin-bottom: 5px;
+  }
+  
+  .stat-box span {
+    font-size: 14px;
+    color: #333;
+  }
+  .buttons {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .btn {
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+  
+  .contact {
+    background: #ff6a00;
+    color: #fff;
+  }
+  
+  .portfolio {
+    background:black;
+    color: #fff;
+    /* color:  #ff6a00; */
+  }
+  .content-section img{
+    top:850px;
+    left: 70px;
+
+  }
+  .fourthpage{
+    
+    width: 100%;
+    height: 700px;
+
+    position: relative;
+    
+    
+  }
+  .icons{
+    height: 30px;
+    width: 30px;
+    border: 2px solid black;
+    padding-top: 6px;
+    margin-top: 30px 30px;
+    
+  }
+  
+  .skill-container{
+    position: absolute;
+    height: 80px;
+    width: 250px;
+    display: flex;
+    gap: 20px;
+    padding: 10px 10px;
+    border: 2px solid #000;
+    
+    margin: 30px 30px;
+    margin-top: 200px;
+    
+    text-align: center;
+    padding-top: 20px;
+   
+    margin-left: 80px;
+  }
+  
+  .fourthpage img{
+    position: absolute;
+    left: 650px;
+  }
+  
+  .skill1{
+    position: absolute;
+    background: palevioletred;
+
+  }
+  .skill1:hover{
+    background: palevioletred;
+    box-shadow: 6px 6px 0 #000;
+
+  }
+  .skill3{
+    position: absolute;
+    background: #9bbcff;
+    top: 100px;
+  }
+  .skill3:hover{
+    background: #9bbcff;
+    box-shadow: 6px 6px 0 #000;
+
+  }
+  .skill5{
+    position: absolute;
+    background: blueviolet;
+    top: 200px;
+  }
+  .skill5:hover{
+    background: blueviolet;
+    box-shadow: 6px 6px 0 #000;
+  }
+
+  .skill2{
+    position: absolute;
+    left: 275px;
+    background: wheat;
+    
+  }
+  .skill2:hover{
+    background: wheat;
+    box-shadow: 6px 6px 0 #000;
+
+  }
+  .skill4{
+    position: absolute;
+    left: 275px;
+    top: 100px;
+    background: burlywood;
+  }
+  .skill4:hover{
+    background: burlywood;
+    box-shadow: 6px 6px 0 #000;
+  }
+  .skill6{
+    position: absolute;
+    left: 275px;
+    top: 200px;
+    background: royalblue;
+  }
+  .skill6:hover{
+    background: royalblue;
+    box-shadow: 6px 6px 0 #000;
+
+  }
+
+  .myh1{
+    position: absolute;
+    top: 100px;
+    bottom: 50px;
+    left: 80px;
+  }
+
+.fifth-page{
+  height: 100px;
+  width: 100%;
+  background: rgb(58, 53, 53);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+
+}
+.fifth-page{
+    color: white;
+}
+.fifth-page button{
+  padding: 8px 13px;
+  box-shadow: 3px 3px;
+  background: yellow;
+  border: none;
+}
+.fifth-page button:hover{
+  background:orange;
+  box-shadow: 4px 4px 0px yellow;
+
+}
+.sixth-page{
+  width: 100%;
+  height:  550px;
+  background:rgb(255, 215, 215);
+  position: relative;
+}
+.sixth-page h1{
+     text-align: center;
+     /* margin-top: 100px; */
+     padding-top: 100px;
+}
+.web-design h1{
+  text-align: justify;
+  padding-top:100px;
+}
+.sixth-page img{
+  left: 110px;
+  width: 500px;
+  height: 330px;
+}
+.web-design{
+  position: absolute;
+  left:660px;
+  text-align:justify;
+  padding: 20px 20px ;
+  margin: 10px 10px;
+
+}
+.web{
+  position: absolute;
+  height: 30px;
+  width: 150px;
+  background: rgb(67, 51, 51);
+  top: 70px;
+  right: 350px;
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 5px;
+}
+.web-design p{
+  position: absolute;
+  top: 210px;
+}
+.web-btn{
+    position: absolute;
+    top: 280px;
+    padding:10px 10px;
+    box-shadow: 4px 4px black;
+    background:orangered;
+    color: white;
+}
+.web-btn:hover{
+  background: #000;
+  box-shadow: 4px 4px orangered;
+
+}
+
+.seventh-page{
+  width: 100%;
+  height:  350px;
+  background:rgb(255, 215, 215);
+  position: relative;
+}
+
+.seventh-page img{
+  position: absolute;
+  right: 110px;
+  width: 500px;
+  height: 330px;
+  top: 20px;
+  
+}
+.web-design2{
+  position: absolute;
+  left: 50px;
+  top: 10px;
+  text-align:justify;
+  padding: 20px 20px ;
+  margin: 10px 10px;
+
+
+}
+.web2{
+  position: absolute;
+  height: 30px;
+  width: 150px;
+  background: rgb(67, 51, 51);
+  /* top: 70px;
+  right: 290px; */
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 5px;
+}
+.web-design2 p{
+  position: absolute;
+  top: 200px;
+  width: 500px;
+}
+.web-design2 h1{
+  position: absolute;
+  top: 80px;
+  text-align: start;
+  width: 500px;
+
+}
+.web-btn2{
+    position: absolute;
+    top: 280px;
+    padding-left:20px;
+    padding-right: 30px;
+    /* width: 120px; */
+    /* margin-left: 50px; */
+    box-shadow: 4px 4px black;
+    background:orangered;
+    color: white;
+    
+}
+.web-btn2:hover{
+  background: #000;
+  box-shadow: 4px 4px orangered;
+
+
+}
+
+
+/* other parts */
+
+.eighth-page{
+  width: 100%;
+  height:  400px;
+  background:rgb(255, 215, 215);
+  position: relative;
+}
+
+.web-design3 h1{
+  text-align: justify;
+  padding-top:100px;
+}
+.eighth-page img{
+  position:absolute;
+  left: 80px;
+  width: 500px;
+  height: 330px;
+  top: 60px;
+}
+.web-design3{
+  position: absolute;
+  left:650px;
+  text-align:justify;
+  padding: 20px 20px ;
+  margin: 10px 10px;
+
+}
+.web3{
+  position: absolute;
+  height: 30px;
+  width: 150px;
+  background: rgb(67, 51, 51);
+  top: 70px;
+  right: 350px;
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 5px;
+}
+.web-design3 p{
+  position: absolute;
+  top: 210px;
+}
+.web-btn3{
+    position: absolute;
+    top: 280px;
+    padding:10px 10px;
+    box-shadow: 4px 4px black;
+    background:orangered;
+    color: white;
+}
+.web-btn3:hover{
+  background: #000;
+  box-shadow: 4px 4px orangered;
+
+}
+
+.ninth-page{
+  width: 100%;
+  height:  450px;
+  background:rgb(255, 215, 215);
+  position: relative;
+}
+
+.ninth-page img{
+  position: absolute;
+  right: 110px;
+  width: 500px;
+  height: 330px;
+  top: 20px;
+  
+}
+.web-design4{
+  position: absolute;
+  left: 50px;
+  top: 10px;
+  text-align:justify;
+  padding: 20px 20px ;
+  margin: 10px 10px;
+
+
+}
+.web4{
+  position: absolute;
+  height: 30px;
+  width: 150px;
+  background: rgb(67, 51, 51);
+  /* top: 70px;
+  right: 290px; */
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 5px;
+}
+.web-design4 p{
+  position: absolute;
+  top: 200px;
+  width: 500px;
+}
+.web-design4 h1{
+  position: absolute;
+  top: 80px;
+  text-align: start;
+  width: 500px;
+
+}
+.web-btn4{
+    position: absolute;
+    top: 280px;
+    padding-left:20px;
+    padding-right: 30px;
+    /* width: 120px; */
+    /* margin-left: 50px; */
+    box-shadow: 4px 4px black;
+    background:orangered;
+    color: white;
+    
+}
+.web-btn4:hover{
+  background: #000;
+  box-shadow: 4px 4px orangered;
+
+
+}
+
+.tenth-page{
+  height: 400px;
+  width: 100%;
+  background-color:white;
+  position: relative;
+  display: flex;
+ 
+}
+.image1{
+  position: absolute;
+  height: 200px;
+  width: 500px;
+  top: 80px;
+  left: 85px;
+  background-color: white;
+  border: 2px solid rgb(27, 25, 25);
+}
+.image1:hover{
+  box-shadow: 3px 3px 0 black;
+}
+.paras{
+  justify-content: center;
+  position: absolute;
+  top: 60px;
+  right: 10px;
+  width: 350px;
+}
+
+.image-box1{
+  height: 60px;
+  width: 60px;
+  border: 2px solid black;
+  margin: 60px 60px;
+  background-image: url("img/avatar-2.jpg.jpeg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+}
+.image2{
+  position: absolute;
+  right:85px;
+  top: 80px;
+  height: 200px;
+  width: 500px;
+  background-color:white;
+  border: 2px solid rgb(27, 25, 25);
+  
+}
+.image2:hover{
+  box-shadow: 3px 3px 0 black;
+}
+.paras2{
+  justify-content: center;
+  position: absolute;
+  top: 60px;
+  right: 10px;
+  width: 350px;
+
+}
+.image-box2{
+  height: 60px;
+  width: 60px;
+  border: 2px solid black;
+  margin: 60px 60px;
+  background-image: url("img/avatar-1.jpg.jpeg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.eleventh-page{
+  display: block;
+  display: flex;
+  height: 700px;
+  width: 100%;
+  position: relative;
+  background: black;
+  background-image: url(img/bg-effect-3.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* margin: 30px 30px; */
+}
+.left-side{
+  height: 500px;
+  width: 40%;
+  background: white;
+  margin: 30px 30px;
+  position: absolute;
+  text-align: center;
+
+  
+
+}
+.first-name{
+  color:black;
+  padding-left: 100px;
+  display: inline-block;
+
+}
+.email{
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500px;
+
+}
+.right-side img{
+  height: 250px;
+  width: 250px;
+  position: absolute;
+  top: 50px;
+  right: 180px;
+  /* color: white; */
+
+}
+
+.iconics{
+  /* height: 250px;
+  width: 250px; */
+  /* background: #000; */
+  position: absolute;
+  right: 400px;
+  top: 350px;
+  /* background-color: white; */
+  color: white;
+  
+
+  
+
+}
+
+
+.iconics i{
+  /* position: absolute; */
+  height: 20px;
+  width: 20px;
+  /* margin: 20px; */
+  background-color: green;
+  
+
+  
+  
+}
+
+
